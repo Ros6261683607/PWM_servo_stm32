@@ -1,0 +1,3 @@
+../Core/Src/freertos.c:28:6:vApplicationGetIdleTaskMemory	24	static
+../Core/Src/freertos.c:47:6:StartServoTask	24	static
+../Core/Src/freertos.c:79:6:StartPrintTask	24	static
